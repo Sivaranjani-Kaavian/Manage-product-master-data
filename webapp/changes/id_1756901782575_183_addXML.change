@@ -1,0 +1,30 @@
+{
+  "changeType": "addXML",
+  "reference": "customer.master.product.variant",
+  "namespace": "apps/customer.master.product.variant/changes/",
+  "creation": "2025-09-03T12:16:28.283Z",
+  "projectId": "customer.master.product.variant",
+  "packageName": "$TMP",
+  "moduleName": "customer/master/product/variant/changes/fragments/openmessage.fragment.xml",
+  "support": {
+    "generator": "@sap-ux/control-property-editor",
+    "sapui5Version": "1.139.0",
+    "command": "addXML"
+  },
+  "originalLanguage": "EN",
+  "layer": "CUSTOMER_BASE",
+  "fileType": "change",
+  "fileName": "id_1756901782575_183_addXML",
+  "content": {
+    "targetAggregation": "content",
+    "index": 10,
+    "fragmentPath": "fragments/openmessage.fragment.xml"
+  },
+  "texts": {},
+  "selector": {
+    "id": "mdm.cmd.product.maintain::sap.suite.ui.generic.template.ListReport.view.ListReport::C_Product--template::ListReport::TableToolbar",
+    "idIsLocal": false
+  },
+  "dependentSelector": {},
+  "jsOnly": false
+}
