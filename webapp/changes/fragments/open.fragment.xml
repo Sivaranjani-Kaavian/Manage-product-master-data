@@ -1,0 +1,5 @@
+<!-- Use stable and unique IDs!-->
+<core:FragmentDefinition xmlns:core='sap.ui.core' xmlns='sap.m'>
+    <!--  add your xml here -->
+    <Button text="open"  id="btn-2a02d5b5" press=".extension.customer.manage.product.mycontroller.onOpenMessageBox"></Button>
+</core:FragmentDefinition>
